@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <style>
     body {
@@ -17,17 +18,36 @@
 </style>
 
 <body>
+    <header class="site-header">
+        <nav class="navigation">
+            <a href="index.html" class="nav-link">
+                Accueil </a>
+            <a href="about.html" class="nav-link">
+                À propos </a>
+            <a href="portfolio.html" class="nav-link">
+                Portfolio
+            </a>
+            <a href="contact.html" class="nav-link">
+                Contact </a>
+        </nav>
+    </header>
     <main>
         <section>
-            <h2 style="color: rgb(255, 255, 255);">About me</h2>
+            <h2 class="text-red">About me</h2>
             <img src="images/photo.jpg" alt="Photo de profil">
-            <p style="color: rgb(247, 247, 247)">I am Inès and I am a junior UX/UI Designer currently developping my
+            <p class="text-red">I am Inès and I am a junior UX/UI Designer currently developping my
                 skills in user-centred design & Figma/PSD/Illustrator + HTML fundamentals while building my first
                 portfoloio.
                 I am passionate about creating interfaces that are functionnal,clean and visually refined interfaces.
                 I'm committed to growing my ability to craft intuitive and meaningful user experiences.
             </p>
-            <h2>About us</h2>
+            <h2 class="text-red">About us</h2>
         </section>
     </main>
+    <main class="contenu-principal"></main>
+    <footer class="site-footer">
+        <p class="footer-text">
+            © 2024 Inès Schyns - All
+        </p>
+    </footer>
 </body>

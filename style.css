@@ -1,0 +1,125 @@
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #34495e;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #2980b9;
+}
+
+/* Header */
+.site-header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+
+    /* Contenu principal */
+    
+}
+.contenu-principal {
+    max-width: 1200px;
+margin: 40px auto;
+padding: 0 20px;
+}
+
+
+/* Navigation */
+.navigation {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.nav-link {
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+    /* Footer */
+    .site-footer {
+        background-color: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 30px 20px;
+        margin-top: 60px;
+
+        .footer-text {
+            margin: 0;
+            font-size: 14px;
+        }
+    }
+
+    .nav-link:hover {
+        background-color: #34495e;
+    }
+
+    .contact-form {
+max-width: 600px;/* Largeur maximum */ margin: 0 auto; /* Centré */
+padding: 30px;
+background: white;
+border-radius: 8px;
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+/* Ombre légère */ }
+
+.form-group{margin-bottom: 20px;/* Espacement entre les champs */}
+
+.form-label {
+display: block;/* Un label par ligne */ margin-bottom: 5px;
+font-weight: bold;
+color:#333;
+}
+.form-input {
+width: 100%; /* Pleine largeur */
+padding: 10px;/* Espacement intérieur */
+border: 1px solid #ddd;
+border-radius: 4px;
+font-size: 16px;
+font-family: inherit;/* Garde la même police */ box-sizing: border-box;/* Inclut padding dans width */
+}
+
+/* État focus (quand on clique dedans) */ .form-input:focus {
+border-color: #3498db; /* Bordure bleue */ outline: none; /* Enlève le outline par défaut */ box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+/* Lueur */ }
+
+/* Bouton submit */ 
+.btn-submit {
+background-color: #3498db;
+color:white ;
+padding: 12px 30px; border: none; border-radius: 4px; font-size:16px;
+ font-weight:bold;cursor:pointer;
+box-sizing: border-box;
+}
+
+.text-red {
+color:rgb(148, 42, 42);
+}

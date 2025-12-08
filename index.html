@@ -5,25 +5,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <style>
-body{
-    color: white;
-}
-a{
-    color: white;
-}
+    body {
+        color: white;
+    }
+
+    a {
+        color: white;
+    }
 </style>
+
 <body style="background-color: black;">
-    <header style="color: aliceblue;">
-        <h2>Welcome</h2>
-        <h1>My Portfolio</h1>
-        <nav>
-            <ul style="color: aliceblue;">
-                <li><a href="index.html">home</a></li>
-                <li><a href="about.html">about</a></li>
-                <li><a href="contact.html">contact</a></li>
-            </ul>
+    <header class="site-header">
+        <nav class="navigation">
+            <a href="index.html" class="nav-link">
+                Accueil </a>
+            <a href="about.html" class="nav-link">
+                À propos </a>
+            <a href="portfolio.html" class="nav-link">
+                Portfolio
+            </a>
+            <a href="contact.html" class="nav-link">
+                Contact </a>
         </nav>
     </header>
     <main>
@@ -45,9 +50,10 @@ a{
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2025 Inès Schyns,tous droits réservés.</p>
-        <p>Email : ines.design@</p>
+    <footer class="site-footer">
+        <p class="footer-text">
+            © 2024 Votre Nom - Tous droits réservés
+        </p>
     </footer>
 </body>
 
